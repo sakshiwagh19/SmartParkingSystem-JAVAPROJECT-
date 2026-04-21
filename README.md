@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Parking System
 ### Java Swing + MySQL
 
@@ -107,3 +108,7 @@ Set `smartparking.ui.LoginFrame` as the main class and run.
 | Car     | ₹ 30      | ₹ 20    |
 | Bike    | ₹ 15      | ₹ 10    |
 | Truck   | ₹ 50      | ₹ 30    |
+=======
+# SmartParkingSystem-JAVAPROJECT-
+MY GIT REPO WITH ECLIPS
+>>>>>>> 22c1dc06177ea7a29bd03042842531d5a1cd4738
