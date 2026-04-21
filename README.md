@@ -1,0 +1,2 @@
+# SmartParkingSystem-JAVAPROJECT-
+MY GIT REPO WITH ECLIPS
